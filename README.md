@@ -272,7 +272,7 @@ Trình duyệt (SPA)  ──HTTPS/JSON──►  Express API (Vercel)  ──SQL
 
 ### (a) Kiểm tra hiệu năng với Lighthouse
 
-Đo trang chủ bằng Lighthouse (Chrome). **Trước:** bản trước tối ưu chạy ở máy nhóm · **Sau:** website thật trên Vercel. Chi tiết: [`docs/10-lighthouse.md`](docs/10-lighthouse.md).
+Đo trang chủ và các trang chức năng cốt lõi bằng Lighthouse (Chrome). **Trước:** bản trước tối ưu chạy ở máy nhóm · **Sau:** website thật trên Vercel. Chi tiết: [`docs/10-lighthouse.md`](docs/10-lighthouse.md).
 
 **Kết quả trước khi tối ưu → sau khi tối ưu:**
 
@@ -287,6 +287,20 @@ Trình duyệt (SPA)  ──HTTPS/JSON──►  Express API (Vercel)  ──SQL
 |---|---|---|
 | **Trước** | ![Lighthouse mobile trước](docs/screenshots/lighthouse-before-home-mobile.jpg) | ![Lighthouse desktop trước](docs/screenshots/lighthouse-before-home-desktop.jpg) |
 | **Sau** | ![Lighthouse mobile sau](docs/screenshots/lighthouse-after-vercel-mobile.png) | ![Lighthouse desktop sau](docs/screenshots/lighthouse-after-vercel-desktop.png) |
+
+**Các trang chức năng cốt lõi** (đo trên bản production chạy local; Giỏ hàng và Thanh toán đo khi đã đăng nhập, giỏ có 2 món — issue [#69](https://github.com/huynhsy986-droid/thai_tu_fashion/issues/69)). Performance / Accessibility / Best Practices / SEO:
+
+| Trang | Mobile | Desktop |
+|---|---|---|
+| Cửa hàng `#shop` | 94 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| Sản phẩm `#product-k01` | 94 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| Giỏ hàng `#cart` | 99 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| Thanh toán `#checkout` | 99 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| Liên hệ `#contact` | 98 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+
+| Giỏ hàng (mobile) | Thanh toán (mobile) |
+|---|---|
+| ![Lighthouse giỏ hàng mobile](docs/screenshots/lighthouse-cart-mobile.png) | ![Lighthouse thanh toán mobile](docs/screenshots/lighthouse-checkout-mobile.png) |
 
 **Các vấn đề đã xác định và cách khắc phục:**
 
