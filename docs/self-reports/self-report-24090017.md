@@ -86,7 +86,7 @@ Các trang động đọc/ghi Supabase qua API; e2e kiểm tra dữ liệu thậ
 
 **Work completed:**
 
-Lighthouse đo → sửa → đo lại (mobile 74→94, accessibility 95→100); Google Analytics 4 + Sentry trình duyệt.
+Lighthouse đo → sửa → đo lại (mobile 74→94, accessibility 95→100); Google Analytics 4 + Sentry trình duyệt. Đo Lighthouse Giỏ hàng và Thanh toán (99/100, PR #70); bật GA4 và Sentry trên website thật và có ảnh bằng chứng (PR #75)
 
 **Evidence of contribution:**
 
@@ -97,7 +97,7 @@ Lighthouse đo → sửa → đo lại (mobile 74→94, accessibility 95→100);
 
 **Difficulties encountered:**
 
-Lần deploy đầu lên Vercel chỉ chạy được API, trang chủ báo "Cannot GET /", phải đổi cách cấu hình. Biến môi trường có tiền tố PUBLIC_ bị Vercel chặn khi lưu dạng Secret. Điểm Lighthouse mobile trên bản thật (86) thấp hơn khi đo ở máy (94–96) vì ảnh lớn tải qua mạng thật, và ảnh chụp báo cáo lần đầu bị lỗi chồng số phải chụp lại.
+Lần deploy đầu lên Vercel chỉ chạy được API, trang chủ báo "Cannot GET /", phải đổi cách cấu hình. Biến môi trường có tiền tố PUBLIC_ bị Vercel chặn khi lưu dạng Secret. Điểm Lighthouse mobile trên bản thật (86) thấp hơn khi đo ở máy (94–96) vì ảnh lớn tải qua mạng thật, và ảnh chụp báo cáo lần đầu bị lỗi chồng số phải chụp lại. "Trang Giỏ hàng và Thanh toán cần đăng nhập nên phải đo Lighthouse mà vẫn giữ phiên đăng nhập; khi bật Sentry phải redeploy thì Vercel mới nhận biến môi trường."
 
 **Self-assessment:** ⟨1–10⟩
 
@@ -109,7 +109,7 @@ Lần deploy đầu lên Vercel chỉ chạy được API, trang chủ báo "Can
 
 **Work completed:**
 
-Tham gia review 2 nhóm (giao diện/trải nghiệm); sửa giao diện theo góp ý nhận được.
+Sửa 6 góp ý của Nhóm 2 (#52, PR #56: ẩn khu quản trị, mã đơn, gợi ý cho khách mới, nhận tin, giỏ hàng, menu); sửa lỗi menu ☰ chồng chữ (#58, PR #59)
 
 **Evidence of contribution:**
 
@@ -128,9 +128,9 @@ Phần đánh giá hai nhóm do bạn đại diện nhóm thực hiện; em hỗ
 
 **Summary of your contributions to the project:**
 
-Em phụ trách frontend và kiểm thử: nối toàn bộ giao diện với API, làm đăng nhập/phân quyền, tích hợp Tailwind CSS, xây trang Giới thiệu và Liên hệ, khung tải và menu người dùng. Em cũng viết test e2e, cấu hình CI, tối ưu Lighthouse (mobile 74 → 86, accessibility 100) và deploy website lên Vercel. Điều em tự hào nhất là website chạy thật trên Vercel với dữ liệu Supabase và mọi thay đổi đều được test tự động trước khi merge. Qua dự án, em học được cách tối ưu hiệu năng web, viết test trên trình duyệt thật và deploy một ứng dụng hoàn chỉnh.  
+Em phụ trách frontend và kiểm thử: nối toàn bộ giao diện với API, làm đăng nhập/phân quyền, tích hợp Tailwind CSS, xây trang Giới thiệu và Liên hệ, khung tải và menu người dùng. Em cũng viết test e2e, cấu hình CI, tối ưu Lighthouse (mobile 74 → 86, accessibility 100) và deploy website lên Vercel. Điều em tự hào nhất là website chạy thật trên Vercel với dữ liệu Supabase và mọi thay đổi đều được test tự động trước khi merge. Qua dự án, em học được cách tối ưu hiệu năng web, viết test trên trình duyệt thật và deploy một ứng dụng hoàn chỉnh. Đo đủ 5 trang cốt lõi; GA4 và Sentry đang chạy trên web thật.  
 
 **Estimated % contribution relative to the whole team:** 34% *(tỷ lệ cả nhóm thống nhất, xem README → Đánh giá mức độ đóng góp)*
 
 **Overall self-assessment score:** ⟨1–10⟩
-10
+9.5
