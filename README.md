@@ -342,14 +342,14 @@ Review ngày 27/11/2026 trên Chrome (máy tính và cửa sổ hẹp).
 **Nhóm được review #1:**
 - **Tên nhóm / Dự án:** Nhóm 3 — Let's Talk, party game trò chuyện trực tiếp cho bạn bè và gia đình
 - **Link dự án:** https://let-s-talk-project-frontend.vercel.app
-- **Người review:** Nguyễn Trần Minh Nguyên (TV2)
-- **Trao đổi:** issue [#47](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/47) trên repo Let's Talk — nhóm bạn đã trả lời và sửa 2 mục (PR [#69](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/pull/69), [#70](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/pull/70)), hoãn 1 mục mobile
+- **Người review:** Nguyễn Trần Minh Nguyên (TV2) — chơi trọn 1 ván (Friends · 10 lượt) trên máy tính 1024/1366px và điện thoại 375px, ngày 29/11/2026
+- **Trao đổi:** issue [#47](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/47) trên repo Let's Talk — nhóm bạn đã trả lời và sửa 2 mục (PR [#69](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/pull/69), [#70](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/pull/70)), hoãn 1 mục mobile; bổ sung chi tiết lần 2 ngày 29/11/2026
 
 | Khía cạnh | Điểm mạnh | Gợi ý cải thiện |
 |---|---|---|
-| Usability | Trang chủ chỉ 2 bước (chọn nhóm chơi Friends/Family → chọn số lượt) rồi bấm "Start Playing"; nút điều hướng chính dễ nhận diện, màn chơi có bộ đếm "Completed 0 / 10". | Bấm "Start Turn" thì dòng "Loading the next activity…" hiện rất nhỏ ở cuối màn hình, xa nút vừa bấm → dễ tưởng nút không phản hồi; nên hiện trạng thái tải ngay trên nút hoặc giữa màn hình. |
-| Aesthetics | Giao diện trực quan, chủ đề "Conversation Universe" tông tím–hồng thống nhất; màn mở đầu "Drop your phone. Let's play." truyền tải đúng tinh thần game. | Màn hình nhỏ còn chật: ở màn chơi, chip "Friends" trên thanh đầu trang đè lên logo "LET'S TALK" khi cửa sổ hẹp (~800px) → ưu tiên sửa bố cục trên thiết bị di động. |
-| User-Friendliness | Ý tưởng và ngữ cảnh rõ ràng (bỏ điện thoại xuống để trò chuyện); repo tổ chức bài bản: tách backend, database, docs, frontend, tools, `.github`, có `.env.example`, wireframe trong `docs`, lịch sử commit/branch/PR rõ ràng. | Một số nội dung, tính năng ghi trong tài liệu hoặc commit chưa thấy hiển thị đầy đủ trên bản live; README nên có hướng dẫn sử dụng ngắn gọn để người đánh giá test nhanh toàn bộ luồng game. |
+| Usability | Luồng chơi trọn vẹn: chọn nhóm và số lượt → START TURN → chọn Truth / Challenge / Mystery → Complete hoặc Skip → End Game có hộp xác nhận "End this game?" → trang Game Complete. Sau mỗi lượt có thông báo "Activity completed. Pass the device to the next person."; nút START TURN mờ đi khi đang tải (sau PR #69). | Trang **Game Complete không tóm tắt ván chơi**: chơi xong 1/10 hoạt động, bỏ qua 0, nhưng trang chỉ hiện "Great Conversations!" → nên hiện số hoạt động đã hoàn thành / bỏ qua để người chơi thấy kết quả. |
+| Aesthetics | Chủ đề "Conversation Universe" tông tím–hồng thống nhất từ trang chủ tới màn chơi; mascot mèo và màn mở đầu "Drop your phone. Let's play." truyền đúng tinh thần game. | Ở màn chơi rộng **1024px**, chip "Friends" trên thanh đầu trang **đè lên logo "LET'S TALK" khoảng 65px** (ở 1366px thì không) → cần breakpoint cho thanh đầu trang ở cỡ máy tính bảng ngang / laptop nhỏ. |
+| User-Friendliness | Hộp xác nhận nói rõ hoạt động đang dở sẽ không được tính; README có mục "Test nhanh"; nhóm trả lời góp ý bằng bảng quyết định và sửa qua PR. | Trên điện thoại 375px **chữ quá nhỏ và nút hơi thấp**: thanh trạng thái màn chơi chỉ 8px ("COMPLETED 0 / 10", "PICK YOUR FATE"), mô tả lựa chọn 10px, câu cuối trang Game Complete 10px chữ nghiêng tím nhạt; nút "HOW TO PLAY" cao 34px, "Exit" / "End Game" 40px (khuyến nghị ≥ 44px, chữ ≥ 12px). |
 
 **Nhóm được review #2:**
 - **Tên nhóm / Dự án:** Nhóm 4 — PawPass, sổ hộ chiếu thú cưng
