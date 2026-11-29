@@ -127,6 +127,7 @@ Chia theo tầng, mỗi người chịu trách nhiệm trọn một mảng (chi 
 - **Tool sử dụng:** wireframe low-fi dựng bằng HTML → xuất PNG (nguồn: [`docs/wireframes/src/`](docs/wireframes/src/)).
 - **Các trang đã thiết kế** (10 trang, mỗi trang có bản desktop + mobile — xem tất cả: [`docs/wireframes/`](docs/wireframes/README.md)):
   ✓ Homepage · ✓ Cửa hàng · ✓ Chi tiết sản phẩm · ✓ Giỏ hàng · ✓ Thanh toán · ✓ Đăng nhập · ✓ Tài khoản · ✓ Quản trị · ✓ Giới thiệu · ✓ Liên hệ
+- **Duyệt:** thiết kế chốt ở Step 1 ngày 21/11/2026 trước khi code ([`docs/01-design-review.md`](docs/01-design-review.md), commit [`562a1e5`](https://github.com/huynhsy986-droid/thai_tu_fashion/commit/562a1e5)); cả nhóm ký xác nhận bảng duyệt wireframe ngày 27/11/2026 ([`docs/wireframes/README.md`](docs/wireframes/README.md#bảng-duyệt-wireframe)).
 
 | Trang chủ | Chi tiết sản phẩm | Liên hệ (mobile) |
 |---|---|---|
