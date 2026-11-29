@@ -318,16 +318,24 @@ Thời gian hiện nội dung đầu tiên trên mobile giảm từ 3,0 s xuốn
 
 ### (b) Theo dõi lỗi và hành vi người dùng
 
+*Bật trên website thật ngày 29/11/2026 (issue [#74](https://github.com/huynhsy986-droid/thai_tu_fashion/issues/74)): đặt biến môi trường trên Vercel rồi redeploy; code tích hợp sẵn từ Sprint 4 (Issue #4).*
+
 **Google Analytics:**
-- [x] Đã tích hợp trong code — **chưa bật trên website** (chưa tạo property GA4)
-- **Tracking ID / Measurement ID:** `G-XXXXXXXXXX` (đặt vào biến `GA_MEASUREMENT_ID` trên Vercel để bật)
-- Gửi lượt xem từng trang và sự kiện mua hàng: xem sản phẩm, thêm giỏ, thanh toán, đăng ký, liên hệ.
+- [x] **Đã bật trên website** — GA4 property "Thai Tu Fashion"
+- **Tracking ID / Measurement ID:** `G-H3G5Y4HVGM` (biến `GA_MEASUREMENT_ID` trên Vercel)
+- Gửi lượt xem từng trang (`page_view` theo route `#home`, `#shop`, `#cart`…) và sự kiện mua hàng: xem sản phẩm, thêm giỏ, thanh toán, đăng ký, liên hệ.
+- Bằng chứng: báo cáo **Thời gian thực** ghi nhận người dùng và các trang đã xem (Trang chủ, Tất cả sản phẩm, Giỏ hàng, sản phẩm, Quản trị…).
 
 **Sentry (hoặc tương đương):**
-- [x] Đã tích hợp trong code — **chưa bật trên website**; nhật ký lỗi JSON có mã request **đang chạy** (Vercel → Logs)
-- **Tool sử dụng:** Sentry (trình duyệt + server)
-- **Project DSN / Config:** biến `SENTRY_DSN`, `SENTRY_DSN_BROWSER` trên Vercel
+- [x] **Đã bật trên website** — Sentry trình duyệt + server; nhật ký lỗi JSON có mã request (Vercel → Logs)
+- **Tool sử dụng:** Sentry (project `thai-tu-fashion`)
+- **Project DSN / Config:** biến `SENTRY_DSN`, `SENTRY_DSN_BROWSER` trên Vercel; trình duyệt nhận DSN qua `GET /api/config`
 - Theo dõi lỗi JavaScript trên trình duyệt và lỗi server (500); mỗi lỗi có mã `requestId` để tra cứu.
+- Bằng chứng: gửi một lỗi thử từ website (`Sentry.captureException`) → Sentry ghi nhận issue `THAI-TU-FASHION-1`, môi trường `production`, kèm trình duyệt, hệ điều hành, URL.
+
+| GA4 — Thời gian thực | Sentry — lỗi thử trên production |
+|---|---|
+| ![GA4 Realtime](docs/screenshots/ga4-realtime.png) | ![Sentry issue](docs/screenshots/sentry-issue.png) |
 
 ---
 
