@@ -57,9 +57,9 @@ Cảm ơn nhóm đã chia sẻ bài làm, chúc nhóm hoàn thiện sản phẩm
 
 ## Phản hồi của nhóm được review
 
-Nhóm PawPass (chủ repo `iceruychi-netizen`) trả lời trong issue [#26](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/26) ngày 27/11/2026: cảm ơn góp ý và cho biết nhóm sẽ cải thiện trong thời gian tới, sau đó đóng issue.
+Nhóm PawPass trả lời trong issue [#26](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/26) (27/11 cảm ơn chung; 28/11 gửi bảng quyết định) và ghi vào [`docs/reviews/received.md`](https://github.com/iceruychi-netizen/PawPass-Hosothucung/blob/main/docs/reviews/received.md), README mục 5(b) của nhóm họ.
 
-| Góp ý | Phản hồi của nhóm PawPass |
-|---|---|
-| Thêm ngày tiêm nhắc lại cho mũi tiêm | Ghi nhận chung, chưa nêu quyết định hay PR cụ thể |
-| Lỗi form bị che, không cuộn về ô lỗi đầu tiên | Ghi nhận chung, chưa nêu quyết định hay PR cụ thể |
+| Góp ý | Quyết định của nhóm PawPass | Kết quả |
+|---|---|---|
+| Form có lỗi không cuộn / focus tới ô lỗi đầu tiên; thông báo lỗi che một phần form | Đã làm | PR [#28](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/28) (`Closes #26`): bấm Lưu mà có ô sai thì tự cuộn ô lỗi đầu tiên ra giữa màn hình và đặt con trỏ vào đó; áp dụng cho mọi form (đăng nhập, đăng ký, thú cưng, lần khám, mũi tiêm, tài liệu, tài khoản) |
+| Thêm ngày tiêm nhắc lại, hiện mũi sắp đến hạn trong "Cần để ý" | Ghi nhận cho bản sau | Cần thêm cột vào bảng `vaccinations` (lược đồ đã duyệt 27/11), sửa API, form và test; sát hạn nên chưa đổi lược đồ — tạm ghi lịch nhắc vào ô Ghi chú |
