@@ -65,6 +65,8 @@ Wireframe low-fidelity (đen trắng, chỉ bố cục) cho **10 trang chính**,
 
 ## Bảng duyệt wireframe
 
+> **Ghi chú về thời điểm duyệt:** thiết kế được review và chốt ở Step 1 ngày **21/11/2026**, trước khi code — [`docs/01-design-review.md`](../01-design-review.md) (commit [`562a1e5`](https://github.com/huynhsy986-droid/thai_tu_fashion/commit/562a1e5)). Wireframe 10 trang được dựng lại từ prototype đã duyệt để lưu hồ sơ cùng ngày (commit [`e99799b`](https://github.com/huynhsy986-droid/thai_tu_fashion/commit/e99799b)). Bảng dưới là lần cả nhóm **ký xác nhận** bộ wireframe, thực hiện ngày **27/11/2026** sau khi bản chấm thử nhắc còn thiếu; ngày ghi trong bảng là ngày thật mỗi người duyệt.
+
 Mỗi thành viên xem toàn bộ wireframe, ghi nhận xét và đánh dấu đồng ý. *Mỗi người tự điền dòng của mình (không điền hộ).*
 
 | Thành viên | Vai trò | Ngày duyệt | Đồng ý | Góp ý |
