@@ -109,7 +109,7 @@ Viết README theo đúng Report Template của môn mà vẫn gọn, dễ đọ
 
 **Work completed:**
 
-Điều phối peer review: chuẩn bị biểu mẫu, chọn 2 nhóm, tổng hợp góp ý; viết kịch bản video demo.
+Điều phối peer review: chuẩn bị biểu mẫu, chọn 2 nhóm, tổng hợp góp ý; viết kịch bản video demo. review PawPass bên trong app, đăng issue #26 trên repo PawPass; nhóm bạn đã sửa theo góp ý (PR #28 của họ); sửa thanh thông báo và nhãn giảm giá theo góp ý #51 (PR #54); ký duyệt wireframe
 
 **Evidence of contribution:**
 
@@ -119,7 +119,7 @@ Viết README theo đúng Report Template của môn mà vẫn gọn, dễ đọ
 
 **Difficulties encountered:**
 
-Hai web được review đều dựng giao diện bằng JavaScript và PawPass yêu cầu đăng nhập mới xem được phần chính, nên em chưa đánh giá được toàn bộ ứng dụng của nhóm PawPass. Viết góp ý sao cho cụ thể (trang nào, vấn đề gì, đề xuất gì) và mang tính xây dựng cũng cần cân nhắc câu chữ.
+Lần đầu em chỉ xem được phần công khai của PawPass. Sau góp ý của giảng viên, em đăng ký tài khoản và dùng thử bên trong ứng dụng, gửi góp ý qua issue #26; nhóm PawPass đã sửa một góp ý (PR #28). Khó nhất là viết góp ý cụ thể, có bước tái hiện, mà vẫn mang tính xây dựng.
 
 **Self-assessment:** 8
 
@@ -129,7 +129,7 @@ Hai web được review đều dựng giao diện bằng JavaScript và PawPass 
 
 **Summary of your contributions to the project:**
 
-Em phụ trách vai trò Product Owner/BA của nhóm: review prototype, viết PRD với 46 tiêu chí nghiệm thu, vẽ wireframe 10 trang cho cả máy tính và điện thoại, lập kế hoạch 5 sprint và viết README theo mẫu báo cáo của môn. Em cũng là người đại diện nhóm đánh giá UI/UX cho hai nhóm FocuSpace và PawPass. Điều em tự hào nhất là bộ tiêu chí nghiệm thu được dùng trực tiếp làm tên test, giúp cả nhóm biết chức năng nào đã xong. Qua dự án, em học được cách viết yêu cầu sản phẩm rõ ràng, làm việc với GitHub theo issue và Pull Request, và trình bày tài liệu cho người khác dễ đọc.
+Em phụ trách vai trò Product Owner/BA của nhóm: review prototype, viết PRD với 46 tiêu chí nghiệm thu, vẽ wireframe 10 trang cho cả máy tính và điện thoại, lập kế hoạch 5 sprint và viết README theo mẫu báo cáo của môn. Em cũng là người đại diện nhóm đánh giá UI/UX PawPass. Điều em tự hào nhất là bộ tiêu chí nghiệm thu được dùng trực tiếp làm tên test, giúp cả nhóm biết chức năng nào đã xong. Qua dự án, em học được cách viết yêu cầu sản phẩm rõ ràng, làm việc với GitHub theo issue và Pull Request, và trình bày tài liệu cho người khác dễ đọc.
 
 **Estimated % contribution relative to the whole team:** 33% *(tỷ lệ cả nhóm thống nhất, xem README → Đánh giá mức độ đóng góp)*
 
