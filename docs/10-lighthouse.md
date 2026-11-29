@@ -47,6 +47,31 @@ Sau khi deploy, đo lại bằng [PageSpeed Insights](https://pagespeed.web.dev/
 | Cửa hàng `#shop` | 76 / 95 / 100 / 100 | **94 / 100 / 100 / 100** | 98 / 95 / 100 / 100 | **100 / 100 / 100 / 100** |
 | Sản phẩm `#product-k01` | 74 / 95 / 100 / 100 | **94 / 100 / 100 / 100** | 98 / 95 / 100 / 100 | **100 / 100 / 100 / 100** |
 | Liên hệ `#contact` *(trang mới)* | — | **98 / 100 / 100 / 100** | — | **100 / 100 / 100 / 100** |
+| Giỏ hàng `#cart` *(đã đăng nhập, 2 món)* | — | **99 / 100 / 100 / 100** | — | **100 / 100 / 100 / 100** |
+| Thanh toán `#checkout` *(đã đăng nhập, 2 món)* | — | **99 / 100 / 100 / 100** | — | **100 / 100 / 100 / 100** |
+
+### Giỏ hàng và Thanh toán — trang cần đăng nhập (issue [#69](https://github.com/huynhsy986-droid/thai_tu_fashion/issues/69), 28/11/2026)
+
+Đo trên bản production chạy local (như các trang trên), tài khoản thử đã đăng nhập và có 2 món trong giỏ. Dùng `--disable-storage-reset` — tương đương bỏ chọn *Clear storage* trong DevTools — để giữ phiên đăng nhập; vì vậy bộ nhớ đệm trình duyệt cũng được giữ, dung lượng tải thấp hơn lần mở đầu tiên.
+
+| Chỉ số | Giỏ hàng mobile | Giỏ hàng desktop | Thanh toán mobile | Thanh toán desktop |
+|---|---|---|---|---|
+| Performance / A11y / BP / SEO | 99 / 100 / 100 / 100 | 100 / 100 / 100 / 100 | 99 / 100 / 100 / 100 | 100 / 100 / 100 / 100 |
+| First Contentful Paint | 1,4 s | 0,4 s | 1,4 s | 0,4 s |
+| Largest Contentful Paint | 1,7 s | 0,6 s | 2,0 s | 0,5 s |
+| Total Blocking Time | 0 ms | 0 ms | 0 ms | 0 ms |
+| Cumulative Layout Shift | 0 | 0 | 0 | 0 |
+
+Báo cáo gốc: [`after-cart-mobile.html`](lighthouse/after-cart-mobile.html) · [`after-cart-desktop.html`](lighthouse/after-cart-desktop.html) · [`after-checkout-mobile.html`](lighthouse/after-checkout-mobile.html) · [`after-checkout-desktop.html`](lighthouse/after-checkout-desktop.html). Không có audit nào bị trừ điểm đáng kể nên không cần sửa thêm; hai trang hưởng lợi từ các tối ưu chung ở mục 3 (gzip, `defer`, tương phản màu).
+
+Đo lại:
+
+```bash
+google-chrome --headless=new --remote-debugging-port=9222 --user-data-dir=/tmp/lh-profile &
+node scripts/lighthouse-logged-in.cjs http://localhost:4000      # đăng ký tài khoản thử + thêm 2 món vào giỏ
+npx lighthouse "http://localhost:4000/#cart" --port=9222 --disable-storage-reset              # mobile
+npx lighthouse "http://localhost:4000/#checkout" --port=9222 --disable-storage-reset --preset=desktop
+```
 
 ## 3. Vấn đề Lighthouse chỉ ra và cách sửa
 
