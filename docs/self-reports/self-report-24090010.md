@@ -112,7 +112,7 @@ Thêm log có mã request và Sentry mà không làm lộ thông tin nhạy cả
 
 **Work completed:**
 
-Tham gia review 2 nhóm (mảng chức năng/dữ liệu); xử lý góp ý liên quan backend.
+ review Nhóm 3 Let's Talk (issue #47 và #78 trên repo họ, chơi trọn một ván, đo cỡ chữ và nút); nhóm bạn sửa 2 mục (PR #69, #70 của họ); sửa nút "+", thông báo thêm giỏ, lỗi chọn size theo góp ý #53 (PR #55)
 
 **Evidence of contribution:**
 
@@ -121,7 +121,7 @@ Tham gia review 2 nhóm (mảng chức năng/dữ liệu); xử lý góp ý liê
 
 **Difficulties encountered:**
 
-Phần peer review chủ yếu do bạn đại diện nhóm thực hiện; em góp ý về mặt chức năng và dữ liệu khi nhóm thảo luận. Khó khăn là sắp xếp thời gian cùng trao đổi với các nhóm khác.
+Bản góp ý đầu còn chung chung nên bị nhận xét là theo mẫu; em chơi lại trọn một ván trên máy tính và điện thoại, đo cỡ chữ và kích thước nút để góp ý cụ thể hơn (issue #78)
 
 **Self-assessment:** ⟨1–10⟩
 9
