@@ -355,7 +355,7 @@ Review ngày 27/11/2026 trên Chrome (máy tính và cửa sổ hẹp).
 - **Tên nhóm / Dự án:** Nhóm 4 — PawPass, sổ hộ chiếu thú cưng
 - **Link dự án:** https://pawpass-hosothucung-web.vercel.app
 - **Người review:** Lê Quang Khanh (TV1) — đã đăng ký tài khoản và dùng thử bên trong ứng dụng
-- **Trao đổi:** issue [#26](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/26) trên repo PawPass — nhóm bạn đã trả lời (cảm ơn, sẽ cải thiện trong thời gian tới) và đóng issue ngày 27/11/2026
+- **Trao đổi:** issue [#26](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/26) trên repo PawPass — nhóm bạn trả lời bằng bảng quyết định (28/11/2026): **đã sửa** lỗi form không cuộn/focus tới ô lỗi đầu tiên qua PR [#28](https://github.com/iceruychi-netizen/PawPass-Hosothucung/pull/28) (`Closes #26`); **ghi nhận cho bản sau** ô ngày tiêm nhắc lại vì phải đổi lược đồ CSDL sát hạn. Chi tiết: [`docs/reviews/received.md`](https://github.com/iceruychi-netizen/PawPass-Hosothucung/blob/main/docs/reviews/received.md) của nhóm PawPass
 
 | Khía cạnh | Điểm mạnh | Gợi ý cải thiện |
 |---|---|---|
