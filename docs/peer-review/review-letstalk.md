@@ -7,7 +7,7 @@
 | **Người review** | Nguyễn Trần Minh Nguyên (TV2, Nhóm 5 — Thai Tu Fashion) |
 | **Ngày dùng thử** | 27/11/2026 · lần 2: 29/11/2026 (chơi trọn 1 ván) |
 | **Thiết bị** | Chrome trên máy tính, thử thêm cửa sổ hẹp |
-| **Trao đổi trực tiếp** | Qua GitHub Issue [#78](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/78) (lần 2, 29/11/2026) và [#47](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/47) trên repo nhóm Let's Talk (Nguyên đăng 26/11/2026); nhóm Let's Talk trả lời 27/11/2026 |
+| **Trao đổi trực tiếp** | Qua GitHub Issue [#78](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/78) và [bình luận bổ sung trong #47](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/47#issuecomment-7256742095) (lần 2, 29/11/2026); [#47](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/47) trên repo nhóm Let's Talk (Nguyên đăng 26/11/2026); nhóm Let's Talk trả lời 27/11/2026 |
 
 **Phạm vi đã dùng thử:** xem repository; trang chủ (chọn Friends · 10 lượt) → màn chơi → bấm "Start Turn" để rút hoạt động.
 
@@ -44,7 +44,7 @@ Nhóm Let's Talk ghi lại toàn bộ trong `docs/peer-review/received-feedback.
 
 ## Lần 2 — 29/11/2026: chơi trọn 1 ván, máy tính và điện thoại
 
-Đã gửi cho nhóm Let's Talk qua issue [#78](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/78) (Nguyên đăng 29/11/2026, kèm 3 ảnh: trang Game Complete, chip đè logo ở 1024px, ngôi sao đè chữ trên mobile).
+Đã gửi cho nhóm Let's Talk qua issue [#78](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/78) và [bình luận bổ sung trong #47](https://github.com/nguyenbaphat59-del/Let-s-Talk-project/issues/47#issuecomment-7256742095) (Nguyên đăng 29/11/2026, kèm 3 ảnh: trang Game Complete, chip đè logo ở 1024px, ngôi sao đè chữ trên mobile).
 
 **Phạm vi:** trang chủ → Friends · 10 lượt → Start Playing → bỏ qua intro → START TURN → Pick Your Fate → Truth → Complete → End Game → xác nhận → trang Game Complete. Thử ở 1024px, 1366px và điện thoại 375px.
 
